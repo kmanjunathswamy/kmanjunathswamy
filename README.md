@@ -1,9 +1,9 @@
-<p align="center"><img src="assets/hero.svg" alt="KMS.DEV: K Manjunatha Swamy, Software Developer, AI and Intelligent Applications, Full Stack Development" width="100%"></p>
+<p align="center"><img src="assets/hero.svg" alt="K Manjunatha Swamy, Software Developer, AI and Intelligent Applications, Full Stack Development" width="100%"></p>
 <p align="center"><img src="assets/typing.svg" alt="Software Developer, AI and Machine Learning Enthusiast, Python Developer, Full Stack Development Learner, Agentic AI Explorer" width="100%"></p>
 
 ## About Me
 
-I’m **K Manjunatha Swamy**, a software developer in Bengaluru, Karnataka, India, with an MCA from JSS Science and Technology University. I build projects that put AI to practical use, from fire detection to carbon-aware routing, and I’m growing my full stack development skills.
+I'm **K Manjunatha Swamy**, a software developer in Bengaluru, Karnataka, India, with an MCA from JSS Science and Technology University. I build projects that put AI to practical use, from fire detection to carbon-aware routing, and I'm growing my full stack development skills.
 
 ## Technology Stack
 
@@ -74,9 +74,13 @@ I’m **K Manjunatha Swamy**, a software developer in Bengaluru, Karnataka, Indi
 
 ## Featured Projects
 
-### Environmental Conservation Using Deep Learning
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center"><a href="https://github.com/kmanjunathswamy/forest-fire-detection"><img src="assets/project-fire.svg" alt="Environmental Conservation Using Deep Learning" width="720"></a></p>
+### 🔥 Environmental Conservation Using Deep Learning
+
+<a href="https://github.com/kmanjunathswamy/forest-fire-detection"><img src="assets/project-fire.svg" alt="Environmental Conservation Using Deep Learning" width="100%"></a>
 
 - Detects forest fires in images with a YOLOv11 object detection model.
 - Formulates resource allocation from simulated fire stations as a transportation problem, using distance and fire intensity as cost.
@@ -86,11 +90,14 @@ I’m **K Manjunatha Swamy**, a software developer in Bengaluru, Karnataka, Indi
 
 [View repository](https://github.com/kmanjunathswamy/forest-fire-detection)
 
-<p align="center"><img src="assets/fire-output.jpg" alt="Project output: two detected fire zones connected to four simulated stations" width="340"><br><sub>Output from the project’s route visualisation</sub></p>
+<p align="center"><img src="assets/fire-output.jpg" alt="Project output: two detected fire zones connected to four simulated stations" width="100%"><br><sub>Output from the project's route visualisation</sub></p>
 
-### Hybrid Green-Aware Model Routing (HGMR)
+</td>
+<td width="50%" valign="top">
 
-<p align="center"><a href="https://github.com/kmanjunathswamy/Global-Carbon-Intensity-Datacenter-Map-with-HGMR-Routing"><img src="assets/project-hgmr.svg" alt="Hybrid Green-Aware Model Routing (HGMR)" width="720"></a></p>
+### 🌍 Hybrid Green-Aware Model Routing (HGMR)
+
+<a href="https://github.com/kmanjunathswamy/Global-Carbon-Intensity-Datacenter-Map-with-HGMR-Routing"><img src="assets/project-hgmr.svg" alt="Hybrid Green-Aware Model Routing (HGMR)" width="100%"></a>
 
 - A carbon-aware routing framework that selects a datacenter for LLM inference requests, balancing sustainability and latency.
 - Uses an XGBoost model for hourly carbon-intensity estimates.
@@ -100,9 +107,14 @@ I’m **K Manjunatha Swamy**, a software developer in Bengaluru, Karnataka, Indi
 
 [View repository](https://github.com/kmanjunathswamy/Global-Carbon-Intensity-Datacenter-Map-with-HGMR-Routing)
 
-### eShopify
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center"><a href="https://github.com/kmanjunathswamy/eshopify"><img src="assets/project-eshop.svg" alt="eShopify" width="720"></a></p>
+### 🛒 eShopify
+
+<a href="https://github.com/kmanjunathswamy/eshopify"><img src="assets/project-eshop.svg" alt="eShopify" width="100%"></a>
 
 - Product catalogs with search and sorting by price or name.
 - Cart saved in the browser, with a simulated checkout.
@@ -111,15 +123,22 @@ I’m **K Manjunatha Swamy**, a software developer in Bengaluru, Karnataka, Indi
 
 [View repository](https://github.com/kmanjunathswamy/eshopify)
 
-### College Complaint Management System
+</td>
+<td width="50%" valign="top">
 
-<p align="center"><img src="assets/project-ccms.svg" alt="College Complaint Management System" width="720"></p>
+### 🎓 College Complaint Management System
+
+<p align="center"><img src="assets/project-ccms.svg" alt="College Complaint Management System" width="100%"></p>
 
 - Desktop application for complaint submission, categorisation and resolution tracking, with full CRUD.
 - Admin dashboard for monitoring, status updates and complaint analytics.
 - Role-based authentication for students, staff and administrators.
 
 **Built with:** Java, MySQL
+
+</td>
+</tr>
+</table>
 
 ## Education
 
@@ -146,7 +165,6 @@ Refreshed daily.
 <img src="assets/stats.svg" alt="GitHub statistics and most used languages" width="100%">
 <img src="assets/streak.svg" alt="Contribution streak" width="100%">
 <img src="assets/graph.svg" alt="Weekly contribution graph" width="100%">
-<img src="assets/snake.svg" alt="Contribution snake animation" width="100%">
 </p>
 
 ## Contact
@@ -158,4 +176,4 @@ Refreshed daily.
 <a href="tel:+918310835562"><img src="assets/btn-phone.svg" alt="Phone +91-8310835562" height="44"></a>
 </p>
 
-<p align="center"><img src="assets/footer.svg" alt="KMS.DEV. Thanks for visiting. Open to connecting." width="100%"></p>
+<p align="center"><img src="assets/footer.svg" alt="Thanks for visiting. Open to connecting." width="100%"></p>
