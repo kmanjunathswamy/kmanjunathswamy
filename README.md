@@ -140,11 +140,7 @@ I'm **K Manjunatha Swamy**, a software developer in Bengaluru, Karnataka, India,
 </tr>
 </table>
 
-<<<<<<< HEAD
 <h2><img src="assets/h-education.svg" alt="Education" width="100%"></h2>
-=======
-## Education
->>>>>>> aba64b03ca0454b98de9c73b824a9740bede6610
 
 <p align="center"><img src="assets/education.svg" alt="MCA, JSS Science and Technology University, 2024 to 2026, CGPA 9.0. BCA, Vijayanagara Sri Krishnadevaraya University, 2021 to 2024, CGPA 9.15. PUC, Sri Vidyaniketan PU College, 2019 to 2021, 83.83%. SSLC, Bethel English Medium High School, 2019, 79.04%." width="600"></p>
 
