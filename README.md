@@ -90,8 +90,6 @@ I'm **K Manjunatha Swamy**, a software developer in Bengaluru, Karnataka, India,
 
 [View repository](https://github.com/kmanjunathswamy/forest-fire-detection)
 
-<p align="center"><img src="assets/fire-output.jpg" alt="Project output: two detected fire zones connected to four simulated stations" width="100%"><br><sub>Output from the project's route visualisation</sub></p>
-
 </td>
 <td width="50%" valign="top">
 
