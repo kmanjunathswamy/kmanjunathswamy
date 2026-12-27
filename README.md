@@ -1,11 +1,13 @@
 <p align="center"><img src="assets/hero.svg" alt="K Manjunatha Swamy, Software Developer, AI and Intelligent Applications, Full Stack Development" width="100%"></p>
 <p align="center"><img src="assets/typing.svg" alt="Software Developer, AI and Machine Learning Enthusiast, Python Developer, Full Stack Development Learner, Agentic AI Explorer" width="100%"></p>
 
-## About Me
+<h2><img src="assets/h-about.svg" alt="About Me" width="100%"></h2>
 
 I'm **K Manjunatha Swamy**, a software developer in Bengaluru, Karnataka, India, with an MCA from JSS Science and Technology University. I build projects that put AI to practical use, from fire detection to carbon-aware routing, and I'm growing my full stack development skills.
 
-## Technology Stack
+<p align="center"><img src="assets/terminal.svg" alt="Terminal summary: K Manjunatha Swamy, Bengaluru, MCA, building computer vision, carbon-aware routing and web apps, learning React, TypeScript, C#, .NET and Agentic AI" width="720"></p>
+
+<h2><img src="assets/h-stack.svg" alt="Technology Stack" width="100%"></h2>
 
 ### Programming Languages
 
@@ -72,7 +74,7 @@ I'm **K Manjunatha Swamy**, a software developer in Bengaluru, Karnataka, India,
 <img src="assets/icons/backend-development.svg" alt="Backend Development" height="34">
 </p>
 
-## Featured Projects
+<h2><img src="assets/h-projects.svg" alt="Featured Projects" width="100%"></h2>
 
 <table>
 <tr>
@@ -89,8 +91,6 @@ I'm **K Manjunatha Swamy**, a software developer in Bengaluru, Karnataka, India,
 **Built with:** Python, YOLOv11, PuLP, OpenCV, Streamlit
 
 [View repository](https://github.com/kmanjunathswamy/forest-fire-detection)
-
-<p align="center"><img src="assets/fire-output.jpg" alt="Project output: two detected fire zones connected to four simulated stations" width="100%"><br><sub>Output from the project's route visualisation</sub></p>
 
 </td>
 <td width="50%" valign="top">
@@ -140,11 +140,11 @@ I'm **K Manjunatha Swamy**, a software developer in Bengaluru, Karnataka, India,
 </tr>
 </table>
 
-## Education
+<h2><img src="assets/h-education.svg" alt="Education" width="100%"></h2>
 
 <p align="center"><img src="assets/education.svg" alt="MCA, JSS Science and Technology University, 2024 to 2026, CGPA 9.0. BCA, Vijayanagara Sri Krishnadevaraya University, 2021 to 2024, CGPA 9.15. PUC, Sri Vidyaniketan PU College, 2019 to 2021, 83.83%. SSLC, Bethel English Medium High School, 2019, 79.04%." width="600"></p>
 
-## Certifications
+<h2><img src="assets/h-certs.svg" alt="Certifications" width="100%"></h2>
 
 | Certification | Issuer |
 |:--|:--|
@@ -152,12 +152,12 @@ I'm **K Manjunatha Swamy**, a software developer in Bengaluru, Karnataka, India,
 | Basics of Cyber Security | Coursera |
 | Java Programming | MindLuster |
 
-## Achievements
+<h2><img src="assets/h-awards.svg" alt="Achievements" width="100%"></h2>
 
 - Volunteered at BITOTSAV, a state-level technical fest, during BCA.
 - Led a retail shop exhibit showcasing retail management expertise at the SMDC Retail Management Expo.
 
-## GitHub Activity
+<h2><img src="assets/h-activity.svg" alt="GitHub Activity" width="100%"></h2>
 
 Refreshed daily.
 
@@ -167,7 +167,7 @@ Refreshed daily.
 <img src="assets/graph.svg" alt="Weekly contribution graph" width="100%">
 </p>
 
-## Contact
+<h2><img src="assets/h-contact.svg" alt="Contact" width="100%"></h2>
 
 <p align="center">
 <a href="https://github.com/kmanjunathswamy"><img src="assets/btn-github.svg" alt="GitHub" height="44"></a>
